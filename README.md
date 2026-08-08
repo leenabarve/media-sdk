@@ -21,7 +21,7 @@ apps/web-app
   React, no DOM, no React Native imports — it could power a CLI unchanged.
 - **`packages/media-react`** / **`packages/media-native`** — thin wrappers.
   `MediaProvider` + hooks (`usePhotos`, `useVideos`, `useMediaEvents`,
-  `useMediaTracking`). These are the *only* layers that import `media-core`,
+  `useMediaTracking`). These are the _only_ layers that import `media-core`,
   and they contain no business logic of their own — they just turn
   `media-core`'s promises/events into React state.
 - **`packages/media-ui-react`** / **`packages/media-ui-native`** — pure,
@@ -99,8 +99,8 @@ prop-getter spreading, loading/error state handling) follows them directly.
 
 ## Submission links
 
-- GitHub repo: _add link_
-- Live app: _add link_
-- SDK docs: _add link_
-- Components docs: _add link_
-- Chat link(s): _add link_
+- GitHub repo: https://github.com/leenabarve/media-sdk
+- Live app: https://media-sdk-web-app.vercel.app
+- SDK docs: https://docs-sdk-eight.vercel.app
+- Components docs: https://docs-components.vercel.app
+- Chat link(s): https://claude.ai/share/cabefd2d-8020-467c-bc41-63ac0fffa305
