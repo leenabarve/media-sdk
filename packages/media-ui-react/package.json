@@ -1,0 +1,17 @@
+{
+  "name": "media-ui-react",
+  "version": "1.0.0",
+  "description": "Headless, pure-UI React components (Grid, Lightbox, ReelSwiper). No knowledge of media-core, media-react, or Pexels - takes data and callbacks purely as props.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.4.0"
+  }
+}

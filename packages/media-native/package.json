@@ -1,0 +1,20 @@
+{
+  "name": "media-native",
+  "version": "1.0.0",
+  "description": "React Native wrapper (provider + hooks) around media-core. Same contract as media-react - contains no business logic of its own.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "media-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #111;
+  color: #eee;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  position: sticky;
+  top: 0;
+  background: #111;
+  border-bottom: 1px solid #333;
+}
+
+.toolbar input {
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.toolbar button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.toolbar button[data-active="true"] {
+  background: #4a90e2;
+  color: white;
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 8px;
+}
+
+.grid img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.load-more-sentinel {
+  height: 1px;
+}
+
+.status {
+  padding: 12px;
+  text-align: center;
+  color: #999;
+}
+
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.lightbox-content {
+  position: relative;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+
+.lightbox-content img {
+  max-width: 90vw;
+  max-height: 85vh;
+  display: block;
+}
+
+.lightbox-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.lightbox-controls button {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.reel-container {
+  height: calc(100vh - 57px);
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.reel-container::-webkit-scrollbar {
+  display: none;
+}
+
+.reel-item {
+  height: calc(100vh - 57px);
+  scroll-snap-align: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.reel-item video {
+  max-height: 100%;
+  max-width: 100%;
+}

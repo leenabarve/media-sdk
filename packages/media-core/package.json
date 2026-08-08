@@ -1,0 +1,13 @@
+{
+  "name": "media-core",
+  "version": "1.0.0",
+  "description": "Framework-agnostic core SDK for the Pexels media API. No React, no DOM, no React Native.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
